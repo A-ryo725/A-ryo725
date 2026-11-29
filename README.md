@@ -5,12 +5,6 @@
 <img src="assets/hello-world.svg" alt="Hello World! 👋" />
 
 </div>
-
-## 👤 About
-- 🧑‍💻 大学2年生
-- 💻 Web・モバイル・システム開発
-- 🤖 AIを使って開発しています(Claude Code, Codex)
-
 ## 🛠 Tech Stack
 
 ### Languages(AI使用)
