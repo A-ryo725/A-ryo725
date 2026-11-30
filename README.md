@@ -49,6 +49,7 @@
   <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48" /></a>
   <a href="https://claude.com/product/claude-code"><img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude Code" title="Claude Code" width="48" height="48" /></a>
   <a href="https://openai.com/codex/"><img src="https://github.com/openai.png" alt="Codex" title="Codex" width="48" height="48" /></a>
+  <a href="https://gemini.google.com/"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" title="Gemini" width="48" height="48" /></a>
   <a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48" /></a>
   <a href="https://www.cloudflare.com/"><img src="https://skillicons.dev/icons?i=cloudflare" alt="Cloudflare" title="Cloudflare" width="48" height="48" /></a>
 </p>
@@ -56,7 +57,7 @@
 | カテゴリ | 技術 |
 | :-- | :-- |
 | **Version Control** | [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/) |
-| **AI** | [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.com/product/claude-code) [![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.com/codex/) |
+| **AI** | [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.com/product/claude-code) [![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.com/codex/) [![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/) |
 | **DB / Cloud** | [![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)](https://firebase.google.com/) [![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/) |
 
 ## 📊 GitHub Stats
