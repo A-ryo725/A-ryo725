@@ -66,32 +66,9 @@
 
 ## 🚀 Activities
 
-<table>
-  <tr>
-    <th>📅 Date</th>
-    <th>💡 Event</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2026-02.05%20%E2%80%93%2002.06-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 02.05 – 02.06" /></td>
-    <td>🔹 <b>SMAPRO HACKATHON</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2026-04.07%20%E2%80%93%2006.18-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 04.07 – 06.18" /></td>
-    <td>🔹 <b>Microsoft Agent Hackathon<br><sub>powered by Tokyo Electron Device</sub></b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2026-04.27%20%E2%80%93%2007.10-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 04.27 – 07.10" /></td>
-    <td>🔹 <b>DevOps × AI Agent Hackathon</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2026-08.01%20%E2%80%93%2008.02-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 08.01 – 08.02" /></td>
-    <td>🔹 <b>Hackit</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2026-11.30%20%E2%80%93%2012.20-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 11.30 – 12.20" /></td>
-    <td>🔹 <b>技育CAMP2026</b></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/activities-timeline.svg" width="100%" alt="Activities timeline: 2026.02.05–02.06 SMAPRO HACKATHON / 2026.04.07–06.18 Microsoft Agent Hackathon powered by Tokyo Electron Device / 2026.04.27–07.10 DevOps × AI Agent Hackathon / 2026.08.01–08.02 Hackit / 2026.11.30–12.20 技育CAMP2026" />
+</div>
 
 ## 📊 GitHub Stats
 
