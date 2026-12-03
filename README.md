@@ -66,11 +66,8 @@
 
 ## 🚀 Activities
 
-<div align="center">
-  <img src="assets/activities-timeline.svg" width="100%" alt="Activities timeline: 2026.02.05–02.06 SMAPRO HACKATHON / 2026.04.07–06.18 Microsoft Agent Hackathon powered by Tokyo Electron Device / 2026.04.27–07.10 DevOps × AI Agent Hackathon / 2026.08.01–08.02 Hackit / 2026.11.30–12.20 技育CAMP2026" />
-</div>
-
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'Segoe UI, Hiragino Sans, sans-serif', 'cScale0': '#1E3A8A', 'cScale1': '#1D4ED8', 'cScale2': '#2563EB', 'cScale3': '#3B82F6', 'cScale4': '#3D59A1', 'cScaleLabel0': '#FFFFFF', 'cScaleLabel1': '#FFFFFF', 'cScaleLabel2': '#FFFFFF', 'cScaleLabel3': '#FFFFFF', 'cScaleLabel4': '#FFFFFF', 'cScaleLabel5': '#7AA2F7', 'cScaleLabel6': '#7AA2F7', 'cScaleLabel7': '#7AA2F7', 'cScaleLabel8': '#7AA2F7', 'cScaleLabel9': '#7AA2F7', 'cScaleLabel10': '#7AA2F7', 'cScaleLabel11': '#7AA2F7', 'cScaleInv0': '#93C5FD', 'cScaleInv1': '#93C5FD', 'cScaleInv2': '#93C5FD', 'cScaleInv3': '#93C5FD', 'cScaleInv4': '#93C5FD', 'nodeBorder': '#7AA2F7', 'lineColor': '#7AA2F7', 'textColor': '#7AA2F7', 'titleColor': '#7AA2F7'}}}%%
 timeline
     title Activities 2026
     2026.02 : SMAPRO HACKATHON (02.05 - 02.06)
