@@ -64,6 +64,16 @@
 | **AI** | [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.com/product/claude-code) [![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.com/codex/) [![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/) [![muse.ai](https://img.shields.io/badge/muse.ai-000000?style=flat-square)](https://muse.ai/) |
 | **DB / Cloud** | [![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)](https://firebase.google.com/) [![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/) |
 
+## 🏆 Activities
+
+| 期間 | イベント |
+| :-- | :-- |
+| 2026.02.05 – 02.06 | SMAPRO HACKATHON |
+| 2026.04.07 – 06.18 | Microsoft Agent Hackathon powered by Tokyo Electron Device |
+| 2026.04.27 – 07.10 | DevOps × AI Agent Hackathon |
+| 2026.08.01 – 08.02 | Hackit |
+| 2026.11.30 – 12.20 | 技育CAMP2026 |
+
 ## 📊 GitHub Stats
 
 <div align="center">
