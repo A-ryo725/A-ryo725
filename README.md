@@ -70,6 +70,16 @@
   <img src="assets/activities-timeline.svg" width="100%" alt="Activities timeline: 2026.02.05–02.06 SMAPRO HACKATHON / 2026.04.07–06.18 Microsoft Agent Hackathon powered by Tokyo Electron Device / 2026.04.27–07.10 DevOps × AI Agent Hackathon / 2026.08.01–08.02 Hackit / 2026.11.30–12.20 技育CAMP2026" />
 </div>
 
+```mermaid
+timeline
+    title Activities 2026
+    2026.02 : SMAPRO HACKATHON (02.05 - 02.06)
+    2026.04 : Microsoft Agent Hackathon (04.07 - 06.18)
+            : DevOps × AI Agent Hackathon (04.27 - 07.10)
+    2026.08 : Hackit (08.01 - 08.02)
+    2026.11 : 技育CAMP2026 (11.30 - 12.20)
+```
+
 ## 📊 GitHub Stats
 
 <div align="center">
