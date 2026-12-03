@@ -64,15 +64,34 @@
 | **AI** | [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.com/product/claude-code) [![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.com/codex/) [![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/) [![muse.ai](https://img.shields.io/badge/muse.ai-000000?style=flat-square)](https://muse.ai/) |
 | **DB / Cloud** | [![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)](https://firebase.google.com/) [![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/) |
 
-## 🏆 Activities
+## 🚀 Activities
 
-| 期間 | イベント |
-| :-- | :-- |
-| 2026.02.05 – 02.06 | SMAPRO HACKATHON |
-| 2026.04.07 – 06.18 | Microsoft Agent Hackathon powered by Tokyo Electron Device |
-| 2026.04.27 – 07.10 | DevOps × AI Agent Hackathon |
-| 2026.08.01 – 08.02 | Hackit |
-| 2026.11.30 – 12.20 | 技育CAMP2026 |
+<table>
+  <tr>
+    <th>📅 Date</th>
+    <th>💡 Event</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/2026-02.05%20%E2%80%93%2002.06-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 02.05 – 02.06" /></td>
+    <td>🔹 <b>SMAPRO HACKATHON</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/2026-04.07%20%E2%80%93%2006.18-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 04.07 – 06.18" /></td>
+    <td>🔹 <b>Microsoft Agent Hackathon<br><sub>powered by Tokyo Electron Device</sub></b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/2026-04.27%20%E2%80%93%2007.10-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 04.27 – 07.10" /></td>
+    <td>🔹 <b>DevOps × AI Agent Hackathon</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/2026-08.01%20%E2%80%93%2008.02-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 08.01 – 08.02" /></td>
+    <td>🔹 <b>Hackit</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/2026-11.30%20%E2%80%93%2012.20-7AA2F7?style=for-the-badge&amp;labelColor=24283b" alt="2026 11.30 – 12.20" /></td>
+    <td>🔹 <b>技育CAMP2026</b></td>
+  </tr>
+</table>
 
 ## 📊 GitHub Stats
 
