@@ -74,7 +74,7 @@ timeline
     2026.04 : Microsoft Agent Hackathon (04.07 - 06.18)
             : DevOps × AI Agent Hackathon (04.27 - 07.10)
     2026.08 : Hackit (08.01 - 08.02)
-    2026.11 : 技育CAMP2026 (11.30 - 12.20)
+    2026.11 : 技育CAMP2026 Vol.7 (11.30 - 12.20)
 ```
 
 ## 📊 GitHub Stats
