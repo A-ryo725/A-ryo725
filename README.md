@@ -82,8 +82,8 @@ timeline
 
 <div align="center">
 
-<img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=A-ryo725&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-<img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-ryo725&layout=compact&langs_count=10&theme=dark&hide_border=true&count_private=true" />
+<img height="170" alt="GitHub Stats" src="https://github-readme-stats-lilac-five-29.vercel.app/api?username=A-ryo725&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+<img height="170" alt="Top Languages" src="https://github-readme-stats-lilac-five-29.vercel.app/api/top-langs/?username=A-ryo725&layout=compact&langs_count=10&theme=dark&hide_border=true&count_private=true" />
 
 <img alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A-ryo725&theme=github_dark" />
 
